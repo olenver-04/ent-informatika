@@ -1,9 +1,0 @@
-[theme]
-base = "light"
-backgroundColor = "#f3f7f9"
-
-[server]
-headless = true
-
-[browser]
-gatherUsageStats = false
